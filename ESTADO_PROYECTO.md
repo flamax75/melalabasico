@@ -10,6 +10,10 @@ Datos contrastados con https://metallab.es/ el 29 de diciembre de 2026. Logroño
 
 ## Comprobaciones
 
+La caché 2 incorpora la diagonal naranja semitransparente, los separadores naranjas, la sombra sutil de los títulos y la franja de servicios bajo la cabecera. La franja es la única animación y admite pausa y movimiento reducido.
+
+Chromium en localhost bajo /melalabasico/ confirmó la continuidad del recorrido, la vista estática y la recarga sin conexión a 320, 390 y 1440 px. Se verificaron el foco visible, la pausa con teclado y los destinos de los tres enlaces. Sin errores de consola ni de instalabilidad.
+
 Chrome sin interfaz en localhost bajo /melalabasico/. Sin errores de instalabilidad ni excepciones de JavaScript. Anchos emulados de 320, 390 y 1440 px sin desbordamiento horizontal. Recarga sin conexión en escritorio con service worker activo, fuente, logotipo y tres enlaces disponibles. Sintaxis de sw.js validada con Node.
 
 Pendiente de comprobación en dispositivos físicos la instalación desde los menús de Android, iPhone y escritorio y la apertura de las aplicaciones de contacto.

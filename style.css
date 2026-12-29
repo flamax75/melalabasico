@@ -8,6 +8,7 @@
 body {
   margin: 0;
   background: #bdbdbb;
+  background-image: linear-gradient(135deg, transparent 38%, #ed692a38 38% 52%, transparent 52%);
   color: #000;
   font: 1.125rem/1.55 Geist, sans-serif;
   overflow-wrap: anywhere;
@@ -25,6 +26,88 @@ img {
   margin: auto;
 }
 
+.franja {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #ed692a;
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+#pausa {
+  appearance: none;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+  background: #ed692a;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+
+#pausa::before {
+  content: "";
+  height: .75rem;
+  width: .25rem;
+  border-inline: .2rem solid;
+}
+
+#pausa:checked::before {
+  width: 0;
+  height: 0;
+  border: .4rem solid transparent;
+  border-left: .65rem solid #000;
+  border-right: 0;
+}
+
+#pausa:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: -3px;
+}
+
+.recorrido {
+  display: flex;
+  animation: desplazar 30s linear infinite;
+}
+
+.recorrido span {
+  flex: none;
+  min-width: 100vw;
+  white-space: nowrap;
+  text-align-last: justify;
+  word-spacing: .3em;
+  padding-right: .55em;
+}
+
+#pausa:checked + .recorrido {
+  animation-play-state: paused;
+}
+
+@keyframes desplazar {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pausa, .recorrido [aria-hidden] {
+    display: none;
+  }
+
+  .recorrido {
+    animation: none;
+  }
+
+  .recorrido span {
+    min-width: 0;
+    flex-shrink: 1;
+    white-space: normal;
+    text-align-last: center;
+    padding: .4rem 1rem;
+  }
+}
+
 main {
   width: min(88%, 48rem);
   margin: 3rem auto;
@@ -35,6 +118,7 @@ h1, h2 {
   line-height: 1.15;
   font-weight: 650;
   text-wrap: balance;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 14%);
 }
 
 h1 {
@@ -48,7 +132,7 @@ h2 {
 section {
   margin-top: 2.5rem;
   padding-top: 2rem;
-  border-top: 1px solid #504745;
+  border-top: 1px solid #ed692a;
 }
 
 ul {

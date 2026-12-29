@@ -17,6 +17,8 @@ Para comprobar la caché, desconecta la red y vuelve a abrir la página. Los dat
 
 ## Mantenimiento
 
+La franja de servicios recorre la pantalla de derecha a izquierda cada 30 segundos. El control de la izquierda pausa y reanuda el recorrido con un clic o con la barra espaciadora. Con movimiento reducido, el texto se muestra completo en líneas estáticas. Al editar la franja, actualiza ambos textos de index.html para que coincidan.
+
 Edita el contenido en index.html y el diseño en style.css. El registro del service worker está en el encabezado HTML. manifest.webmanifest define la instalación. Actualiza la lista de recursos en sw.js y aumenta el número de versión de la caché con cada cambio publicado. Tras cerrar las pestañas antiguas, vuelve a abrir la página para usar la nueva versión.
 
 Las rutas relativas permiten servir la raíz o una subcarpeta como /melalabasico/. El repositorio está preparado para GitHub Pages desde main, raíz. Despliegue y dominio pendientes de autorización.
