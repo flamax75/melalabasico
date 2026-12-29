@@ -23,6 +23,16 @@ Edita el contenido en index.html y el diseño en style.css. El registro del serv
 
 Las rutas relativas permiten servir la raíz o una subcarpeta como /melalabasico/. El repositorio está preparado para GitHub Pages desde main, raíz. Despliegue y dominio pendientes de autorización.
 
+## Panel de servicios
+
+Las seis teclas se distribuyen en dos columnas en móvil y tres desde 44 rem. Pulsa una tecla o usa Intro o Espacio para ver el detalle y repite para volver. Contacto incluye teléfono, WhatsApp y correo. Los accesos flotantes permiten llamar o escribir directamente. Con movimiento reducido el cambio de cara es inmediato.
+
+## Recuperar la versión clásica
+
+Con el árbol limpio, ejecuta `git fetch origin --tags` y `git switch respaldo-version-clasica` para consultar la versión clásica. La etiqueta `v1.0-clasica` identifica el mismo commit 4b82cfe. Vuelve con `git switch main`.
+
+Para recuperar el diseño clásico en main conservando el historial, ejecuta `git restore --source=v1.0-clasica -- index.html style.css`. Incrementa la versión de caché en sw.js, comprueba la página y crea un commit con esos tres archivos.
+
 ## Fuentes
 
 Servicios, contactos e icono original de 512 px proceden de https://metallab.es/. Los iconos de 180 y 192 px se derivan de ese original. El PNG naranja es el archivo facilitado. Geist variable Latin procede de Fontsource y su licencia figura en OFL.txt.

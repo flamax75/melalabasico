@@ -1,5 +1,5 @@
 const prefix = 'metallab-' + self.registration.scope + '-'
-const version = prefix + '2'
+const version = prefix + '3'
 const files = [
   './', './index.html', './style.css', './geist.woff2',
   './metallab_logo_naranja.png', './manifest.webmanifest',

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-29 de diciembre de 2026. Primera versión de METAL.LAB Básica en main. Sitio estático con cinco servicios, contacto directo y PWA. GitHub Pages y dominio pendientes.
+29 de diciembre de 2026. Panel industrial de METAL.LAB Básica en main. Sitio estático con cinco servicios, contacto directo y PWA. GitHub Pages y dominio pendientes.
 
 ## Identidad y contenido
 
@@ -8,12 +8,10 @@ El manual recomienda el logotipo con lema para la web. El PNG suministrado y el 
 
 Datos contrastados con https://metallab.es/ el 29 de diciembre de 2026. Logroño, La Rioja. Teléfono y WhatsApp +34 614 453 700. Correo tallermetal.lab@gmail.com.
 
-## Comprobaciones
+## Versión 3
 
-La caché 2 incorpora la diagonal naranja semitransparente, los separadores naranjas, la sombra sutil de los títulos y la franja de servicios bajo la cabecera. La franja es la única animación y admite pausa y movimiento reducido.
+Seis teclas con giro de 180 grados, descripciones originales y contacto directo. Se conservan la presentación, el logotipo y la franja con pausa. El respaldo clásico está identificado en README.md.
 
-Chromium en localhost bajo /melalabasico/ confirmó la continuidad del recorrido, la vista estática y la recarga sin conexión a 320, 390 y 1440 px. Se verificaron el foco visible, la pausa con teclado y los destinos de los tres enlaces. Sin errores de consola ni de instalabilidad.
+Chrome sin interfaz en localhost comprobó los anchos de 320, 390 y 1440 px, la apertura de las seis teclas, el movimiento reducido, la caché 3 y la recarga sin conexión. Sin errores de instalabilidad. A 390 × 844 px la página ocupa 767 px de alto. En pantallas bajas se permite el desplazamiento.
 
-Chrome sin interfaz en localhost bajo /melalabasico/. Sin errores de instalabilidad ni excepciones de JavaScript. Anchos emulados de 320, 390 y 1440 px sin desbordamiento horizontal. Recarga sin conexión en escritorio con service worker activo, fuente, logotipo y tres enlaces disponibles. Sintaxis de sw.js validada con Node.
-
-Pendiente de comprobación en dispositivos físicos la instalación desde los menús de Android, iPhone y escritorio y la apertura de las aplicaciones de contacto.
+Queda pendiente comprobar la instalación y la apertura de aplicaciones de contacto en dispositivos físicos.
