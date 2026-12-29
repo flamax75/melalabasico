@@ -25,6 +25,8 @@ Las rutas relativas permiten servir la raíz o una subcarpeta como /melalabasico
 
 ## Panel de servicios
 
+La versión 4 de la caché incluye el relieve de las seis teclas, el hundimiento al pulsar antes del giro y el pie de dos líneas con enlace a Flamax Media en una pestaña nueva.
+
 Las seis teclas se distribuyen en dos columnas en móvil y tres desde 44 rem. Pulsa una tecla o usa Intro o Espacio para ver el detalle y repite para volver. Contacto incluye teléfono, WhatsApp y correo. Los accesos flotantes permiten llamar o escribir directamente. Con movimiento reducido el cambio de cara es inmediato.
 
 ## Recuperar la versión clásica

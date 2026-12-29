@@ -8,6 +8,10 @@ El manual recomienda el logotipo con lema para la web. El PNG suministrado y el 
 
 Datos contrastados con https://metallab.es/ el 29 de diciembre de 2026. Logroño, La Rioja. Teléfono y WhatsApp +34 614 453 700. Correo tallermetal.lab@gmail.com.
 
+## Versión 4
+
+Las seis teclas tienen sombras suaves y se hunden 2 px al pulsar antes del giro. El pie muestra los derechos de 2026 y el enlace a Flamax Media en una pestaña nueva. La PWA usa la caché 4.
+
 ## Versión 3
 
 Seis teclas con giro de 180 grados, descripciones originales y contacto directo. Se conservan la presentación, el logotipo y la franja con pausa. El respaldo clásico está identificado en README.md.
