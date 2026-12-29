@@ -1,0 +1,108 @@
+@font-face {
+  font-family: Geist;
+  src: url("./geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  background: #bdbdbb;
+  color: #000;
+  font: 1.125rem/1.55 Geist, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header {
+  background: #000;
+  padding: clamp(2.5rem, 8vw, 4.5rem) 12%;
+}
+
+img {
+  display: block;
+  width: min(100%, 34rem);
+  height: auto;
+  margin: auto;
+}
+
+main {
+  width: min(88%, 48rem);
+  margin: 3rem auto;
+}
+
+h1, h2 {
+  margin: 0;
+  line-height: 1.15;
+  font-weight: 650;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(1.875rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: 1.625rem;
+}
+
+section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #504745;
+}
+
+ul {
+  margin-bottom: 0;
+  padding-left: 1.4em;
+}
+
+li + li {
+  margin-top: .65rem;
+}
+
+.contacto {
+  display: grid;
+  gap: .75rem;
+}
+
+a {
+  display: grid;
+  place-items: center;
+  padding: 1rem .5rem;
+  background: #000;
+  color: #bdbdbb;
+  font-weight: 550;
+  text-align: center;
+  text-decoration: none;
+}
+
+a:first-child {
+  background: #ed692a;
+  color: #000;
+}
+
+a:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+@media (min-width: 46rem) {
+  main {
+    margin-block: 4rem;
+    font-size: 1.25rem;
+  }
+
+  .contacto {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  a:last-child {
+    grid-column: 1 / -1;
+  }
+}
